@@ -1,0 +1,36 @@
+# SBT
+target/
+project/target/
+project/project/
+.bsp/
+
+# Scala-IDE
+.scala_dependencies
+.worksheet
+.cache
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+.metals/
+.bloop/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.swp
+*.swo
+*~
